@@ -5,8 +5,9 @@ _**Warning:** The old download links are no longer active and will take you to a
 ----
 
 ## Installing Server
-1. Copy the `server` directory to somewhere easily accessible.
-2. Edit config.ini to your liking (or leave it for the default settings).
-3. Run `MIVServer.exe` to start the server using your configuration.
-4. ???
-5. Profit!!!
+1. Extract the 7z (7-zip) file to a folder on your desktop (or wherever you like, you can delete it after installing the server and client).
+2. Copy the `server` directory to somewhere easily accessible.
+3. Edit config.ini to your liking (or leave it for the default settings).
+4. Run `MIVServer.exe` to start the server using your configuration.
+5. ???
+6. Profit!!!
