@@ -5,8 +5,8 @@ _**Warning:** The old download links are no longer active and will take you to a
 ----
 
 ## Installing Server
-1. Copy the "server" directory to somewhere easily accessible.
+1. Copy the `server` directory to somewhere easily accessible.
 2. Edit config.ini to your liking (or leave it for the default settings).
-3. Run MIVServer.exe to start the server using your configuration.
+3. Run `MIVServer.exe` to start the server using your configuration.
 4. ???
 5. Profit!!!
