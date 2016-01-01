@@ -1,6 +1,6 @@
 # Using the client
 
-_Client files can be downloaded from [here](https://github.com/achlubek/gta-iv-multiplayer/blob/gh-pages/miv_alpha_2_bin_rel.7z) or [built from source](https://github.com/achlubek/gta-iv-multiplayer/wiki/building-from-source).
+_Client files can be downloaded from [here](https://github.com/achlubek/gta-iv-multiplayer/blob/gh-pages/miv_alpha_2_bin_rel.7z) or [built from source](https://github.com/achlubek/gta-iv-multiplayer/wiki/building-from-source)._
 
 ----
 
@@ -9,3 +9,11 @@ _Client files can be downloaded from [here](https://github.com/achlubek/gta-iv-m
 2. Edit server.ini in your favourite text/code editor (Notepad++ is recommended for ease). Set the IP and port to your server IP and port, and set your server nickname.
 3. Run GTA IV.
 4. Press `L` key and MIV will connect to the server. **Make sure you are out of any building or car before doing this.**
+
+## Removing Client
+Delete the following files:
+* `MIVSDK.dll`
+* `server.ini`
+* `scripts\miv_client.net.dll`
+
+If you didn't have `xlive.dll` before installing, then delete this too if you like.
