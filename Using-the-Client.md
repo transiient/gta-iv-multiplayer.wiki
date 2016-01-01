@@ -14,6 +14,11 @@ _Client files can be downloaded from [here](https://github.com/achlubek/gta-iv-m
 Delete the following files:
 * `MIVSDK.dll`
 * `server.ini`
+* `ScriptHook.dll`
+* `ScriptHookDotNet.dll`
+* `ScriptHookDotNet.asi`
 * `scripts\miv_client.net.dll`
 
 If you didn't have `xlive.dll` before installing, then delete this too if you like.
+
+**WARNING:** If you were using LCPDFR or another mod that uses ScriptHook/ScriptHookDotNet, you'll have to copy the files from that mod back to your game directory after deleting the ones that came with MIV. Deleting all the above files except `ScriptHook.dll` and `ScriptHookDotNet.asi` _might_ work but isn't recommended.
