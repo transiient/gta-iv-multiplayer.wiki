@@ -1,6 +1,6 @@
 # GTA IV Multiplayer
 
-_Please note, this project is **no longer maintained**._
+_This project is no longer maintained by its original author, however, I'll try to fix bugs and add new stuff wherever I can._
 
 ----
 
